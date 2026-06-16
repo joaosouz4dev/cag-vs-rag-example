@@ -1,0 +1,23 @@
+{
+  "name": "cag-vs-rag-example",
+  "version": "1.0.0",
+  "description": "Exemplo minimo de CAG (Cache-Augmented Generation) com prompt caching da Anthropic, comparado a RAG.",
+  "type": "module",
+  "main": "src/ask.js",
+  "scripts": {
+    "ask": "node src/ask.js"
+  },
+  "keywords": [
+    "cag",
+    "rag",
+    "prompt-caching",
+    "anthropic",
+    "claude"
+  ],
+  "author": "João Victor Souza",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.68.0",
+    "dotenv": "^16.4.5"
+  }
+}
